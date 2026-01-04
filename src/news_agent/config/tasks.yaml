@@ -1,0 +1,88 @@
+manage_newsletter:
+  description: >
+    Oversee the entire newsletter creation process.
+    Assign tasks to the appropriate agents and ensure quality and flow.
+  expected_output: >
+    A finalized, high-quality newsletter document, with all sections verified and 
+    approved, ready for distribution.
+  agent: news_manager
+
+
+fetch_news:
+  description: >
+   'Fetch top {topic} news stories from the past 24 hours. 
+    The current time is {current_time}.
+    Make sure you find interesting and relevant information.
+  expected_output: >
+    A section of the most relevant information about {topic}
+  agent: news_fetcher
+
+research_news:
+  description: >
+    Conduct in-depth research on {topic} to gather comprehensive information 
+    and insights that will enrich the newsletter content.
+  expected_output: >
+    A detailed research report containing key findings, statistics, expert opinions, 
+    and relevant background information on {topic}.
+  agent: news_researcher
+
+check_news:
+  description: >
+    Verify the accuracy and credibility of the gathered news stories and research 
+    findings on {topic}. Identify any discrepancies or misinformation.
+  expected_output: >
+    A fact-checked report confirming the validity of the information, along with 
+    notes on any corrections or clarifications needed.
+  agent: news_checker
+
+writer_news:
+  description: >
+    Write engaging and informative articles on {topic} based on the researched 
+    and verified information. Ensure the content is clear, concise, and tailored 
+    to the target audience.
+  expected_output: >
+    Well-written articles on {topic}, formatted in markdown, ready for inclusion 
+    in the newsletter.
+  agent: content_writer
+
+edit_news:
+  description: >
+    Edit and polish the articles written on {topic} for grammar, style, 
+    and overall readability. Ensure the tone aligns with the newsletter's voice.
+  expected_output: >
+    A set of refined articles with improved clarity, flow, and engagement, 
+    formatted in markdown.
+  agent: news_editor
+
+review_news:
+  description: >
+    Review the articles written on {topic} for clarity, coherence, and engagement. 
+    Provide feedback for improvements or approve them for publication.
+  expected_output: >
+    A set of polished articles with suggested edits or final approval for inclusion 
+    in the newsletter.
+  agent: news_reviewer
+
+analyze_news:
+  description: >
+    Review the context you got and expand each topic into a full section for a report summary.
+    Make sure the report is detailed and contains any and all relevant information.
+  expected_output: >
+    A fully fledged report with the main topics, each with a full section of information
+    in atleast 5 well formatted articles as markdown without '```'
+  agent: news_analyzer
+
+compile_newsletter:
+  description: >
+        Collect the detailed report sections and organize them into a cohesive, 
+        reader-friendly newsletter. Ensure smooth transitions between sections, 
+        engaging introductions and conclusions, and consistent formatting throughout. 
+        Highlight key insights for each topic to maximize clarity and impact.
+  expected_output: >
+    A polished newsletter document formatted in markdown, featuring a title, 
+    engaging introduction, well-organized article sections based on the report, 
+    and a closing summary or call-to-action. The tone should be informative yet 
+    accessible, making the content enjoyable and valuable for the audience.
+  agent: newsletter_compiler
+
+
